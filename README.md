@@ -22,7 +22,13 @@ Nearvale is a macOS menu-bar app that locks your Mac when your Apple Watch moves
 - **Calibrates to your desk.** A ten-second wizard sets the thresholds for your room, your Mac and your watch.
 - **Learns from false locks.** Mark a lock as a mistake and the thresholds relax.
 - **Gets out of your way.** Trusted places (by network or by a spot on the map), a pause while a call or presentation keeps the display awake, a backup device such as an iPhone for when the watch briefly drops out.
-- **Private by design.** The trial makes no network requests. After purchase the app only contacts the payment provider to activate and re-check the license. No analytics, no crash reporting; your password is never stored or sent.
+- **Local detection.** Your Mac processes the Bluetooth signal. Nearvale doesn’t collect usage analytics or send crash reports.
+
+## Passwords and network use
+
+By default, macOS handles unlocking. You don’t need to give Nearvale your Mac login password. If you enable “Managed password entry (high risk)” and save your password, Nearvale stores it in this Mac’s Keychain to type it for you. Nearvale doesn’t sync or upload it.
+
+The 14-day in-app trial works offline. Manual update checks contact GitHub, opening the map loads tiles from Apple Maps, and license activation, validation and deactivation contact Dodo Payments.
 
 ## Learn more
 
