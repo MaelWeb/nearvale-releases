@@ -40,7 +40,7 @@
 <main id="main">
 <article class="prose">
 <h1>隐私政策</h1>
-<p class="updated">最近更新：2026-11-24</p>
+<p class="updated">最近更新：2026-12-17</p>
 <blockquote><p>本页是英文版的中文译本；如有不一致，以<a href="../privacy.html">英文版</a>为准。</p></blockquote>
 
 <p>Nearvale 是一款在 Apple Watch 离开时锁定 Mac 的菜单栏应用，设计上不需要知道任何关于你的信息。本政策说明数据离开你 Mac 的少数几种情况，以及你购买许可证或访问本网站时会发生什么。「我们」指<a href="terms.html">许可协议</a>中写明的 Nearvale 开发者。</p>
@@ -48,8 +48,8 @@
 <h2>摘要</h2>
 <ul>
   <li>距离检测、锁屏和全部设置都只在你的 Mac 上。</li>
-  <li>免费试用期间不发起任何网络请求。</li>
-  <li>购买后，应用只在激活、重新校验和停用许可证时联系 Dodo Payments，发送许可证密钥与一个随机设备标签。</li>
+  <li>14 天应用内试用无需联网验证。即使在试用期间，手动检查更新和打开地图选点也会联网。</li>
+  <li>Nearvale 会联系 Dodo Payments 激活、校验和停用许可证。</li>
   <li>没有埋点、追踪、广告或崩溃上报；我们从不接收你的密码。</li>
 </ul>
 
@@ -57,13 +57,14 @@
 <ul>
   <li><strong>蓝牙信号读数</strong>：来自你的手表（以及你选择的辅助设备），用来判断你是否在附近。它们只在内存中处理；只有每次锁定那一刻的信号强度会保存在锁定记录里。</li>
   <li><strong>设置、锁定记录</strong>（每次锁定的时间、原因与信号强度，最多 200 条）<strong>与诊断日志</strong>（锁定、进出信任场所、所绑定设备名称等事件），保存在你的用户资源库中。你可以在「设置 → 诊断」里导出或清空。</li>
-  <li><strong>授权状态</strong>，以及仅在你开启可选的「托管密码自动输入」时的登录密码，保存在 macOS 钥匙串中。</li>
+  <li><strong>授权状态</strong>保存在 macOS 钥匙串中。</li>
+  <li><strong>Mac 登录密码</strong>：默认由 macOS 负责解锁，Nearvale 无需获取密码。只有你主动开启「托管密码自动输入（高风险）」并保存密码后，Nearvale 才会将密码存入本机钥匙串，通过辅助功能模拟键入，不会同步或上传。你可以在「设置 → 解锁」的托管密码选项中点「清除」删除它。</li>
   <li><strong>位置</strong>是可选的。授权定位服务后，Nearvale 会读取 Wi-Fi 名称；只有你保存了按位置的信任场所，才会把当前位置与之比对。位置只在本机比对，从不上传。</li>
 </ul>
 
 <h2>应用发起的网络连接</h2>
 <ol>
-  <li><strong>许可证激活与校验</strong>（仅付费版本）：激活时、此后约每 7 天（服务端报告许可证失效期间约每 6 小时一次，以便续费后自动恢复）、以及停用时，应用通过 HTTPS 向 Dodo Payments 发送你的许可证密钥和一个随机设备标签（例如「Mac-1A2B3C」），不发送电脑名称或任何使用数据。</li>
+  <li><strong>许可证管理</strong>：Nearvale 通过 HTTPS 向 Dodo Payments 发送许可证密钥。激活时附带随机设备标签，校验和停用时附带激活编号，不发送电脑名称或使用数据。应用通常约每 7 天自动校验一次；服务端报告许可证失效期间，约每 6 小时复查一次，以便续费后自动恢复。</li>
   <li><strong>检查更新</strong>：只在你点击时向 GitHub 发送一次请求，读取最新版本号，不带任何本机信息。</li>
   <li><strong>地图图块</strong>：只在「在地图上选择…」窗口打开期间，由 Apple 地图加载当前画面的图块；你选的位置不会被发送。</li>
 </ol>
@@ -73,7 +74,7 @@
 <p>购买由记录商户 Dodo Payments 处理。Dodo Payments 会收集你的姓名、邮箱、账单国家 / 地区和支付信息，用于完成付款与订阅续费、计算税费、防范欺诈和发送许可证密钥，适用 <a href="https://dodopayments.com/privacy-policy">Dodo Payments 隐私政策</a>。我们会收到邮箱、国家 / 地区、金额和许可证密钥等订单信息，用于提供许可证、退款与支持；我们不会收到完整的银行卡信息。</p>
 
 <h2>本网站</h2>
-<p>本网站是托管在 GitHub Pages 上的静态网站，不使用 Cookie、分析工具或第三方脚本。GitHub 可能保留 IP 地址等常规服务器日志，适用 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。购买完成后，Dodo Payments 可能把你带回我们的感谢页，并在网址里附上许可证密钥；页面会把密钥显示给你、从地址栏中移除，并且不会发送到任何地方。</p>
+<p>本网站是托管在 GitHub Pages 上的静态网站，不使用 Cookie、分析工具或第三方脚本。GitHub 可能保留 IP 地址等常规服务器日志，适用 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。购买完成后，Dodo Payments 可能在感谢页网址中附上许可证密钥。浏览器加载页面时会将该网址发给 GitHub Pages，页面脚本随后会移除地址栏中的参数，在本机显示密钥，不再转发。</p>
 
 <h2>邮件</h2>
 <p>如果你发邮件到 <a href="mailto:support@nearvale.app">support@nearvale.app</a>，我们只用你的邮件和地址来回复并帮助你。你附上的诊断日志已由应用脱敏。</p>
