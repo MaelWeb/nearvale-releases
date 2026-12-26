@@ -27,7 +27,7 @@
 <meta name="twitter:description" content="Nearvale locks your Mac when your Apple Watch moves away and wakes it when you come back. A small menu-bar app for macOS 14+.">
 <meta name="twitter:image" content="https://nearvale.app/assets/og.png">
 <link rel="icon" type="image/png" href="assets/icon.png">
-<link rel="stylesheet" href="assets/style.css?v=d2fd399f">
+<link rel="stylesheet" href="assets/style.css?v=c213d80c">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,10 +43,10 @@
   <h1>Walk away. Your Mac locks itself.</h1>
   <p class="hero__lead">Nearvale measures the Bluetooth distance between your Apple Watch and your Mac. Leave your desk and the screen locks; come back and it wakes up, ready for “Unlock with Apple Watch”.</p>
   <div class="actions">
-    <a class="btn btn--primary" href="https://github.com/MaelWeb/nearvale-releases/releases/latest/download/Nearvale.dmg">Download the free trial</a>
+    <a class="btn btn--primary" href="https://github.com/MaelWeb/nearvale-releases/releases/latest/download/Nearvale.dmg">Try free for 14 days</a>
     <a class="btn btn--secondary" href="#pricing">From $5.99/year</a>
   </div>
-  <p class="hero__meta">macOS 14 or later · On-device detection · No login password needed by default · <a href="https://github.com/MaelWeb/nearvale-releases/releases/latest">All versions and checksums</a></p>
+  <p class="hero__meta">No card required · <a href="#try">Test your first walk-away lock</a><br>macOS 14 or later · On-device detection · No login password needed by default · <a href="https://github.com/MaelWeb/nearvale-releases/releases/latest">All versions and checksums</a></p>
 </section>
 
 <section class="section demo">
@@ -71,13 +71,20 @@
   </div>
 </section>
 
-<section class="section">
-  <h2>Set up in a minute</h2>
+<section class="section trial" id="try">
+  <h2>Try it at your desk</h2>
+  <p class="section__lead">Use a Mac running macOS 14 or later and an Apple Watch signed in to the same Apple Account. Nothing to install on your watch. <a href="https://github.com/MaelWeb/nearvale-releases/releases/latest/download/Nearvale.dmg">Start your free 14-day trial</a> without a card.</p>
   <ol class="steps">
-    <li><strong>Install and open Nearvale</strong>It appears in the menu bar and walks you through Bluetooth permission.</li>
-    <li><strong>Pair your Apple Watch</strong>Pick your watch in Settings. Nothing to install on the watch.</li>
-    <li><strong>Turn on “Unlock with Apple Watch”</strong>In macOS System Settings, so coming back unlocks as well as wakes.</li>
+    <li><strong>Connect your watch</strong>Open Nearvale and follow the <a href="help.html#2-permissions">permissions checklist</a> for Bluetooth and screen locking. Select your watch in Settings → Device.</li>
+    <li><strong>Calibrate for 10 seconds</strong>Run the calibration wizard in Settings → Distance in your usual posture. Type or read for a bit to check for false locks.</li>
+    <li><strong>Walk away and come back</strong>Hide sensitive content and keep your Mac awake with the lid open. Walk away for several seconds. Check the lock history in Settings → Diagnostics when you return. For automatic unlocking, enable “Unlock with Apple Watch” in macOS.</li>
   </ol>
+  <h3>How did it go?</h3>
+  <details><summary>I can’t find my watch during setup or after sleep</summary><p>Wear your unlocked watch close to the Mac. If all devices are unnamed, start with the strongest signal and check that it drops as you move your wrist away. If your watch stays missing after sleep, try pairing it again in Nearvale.</p></details>
+  <details><summary>My Mac locked while I was sitting here</summary><p>After unlocking, click “Was that a false lock?” in the menu bar panel to adjust the settings automatically. Calibrate again if you changed desks.</p></details>
+  <details><summary>My Mac stayed unlocked when I left</summary><p>Press ⌃⌘Q to lock manually. When you return, check for a pause or a trusted place in the menu bar, then review Permissions and Diagnostics in Settings. Bluetooth varies with your surroundings. Lock manually when privacy matters.</p></details>
+  <p class="trial-note">Share your results <a href="mailto:support@nearvale.app?subject=Nearvale%20trial%20feedback&amp;body=Leave%20anything%20you%20didn%E2%80%99t%20test%20blank.%0D%0AmacOS%20/%20Nearvale%20versions%3A%20%0D%0APaired%20successfully%3A%20%0D%0ALocked%20while%20seated%3A%20%0D%0AStayed%20unlocked%20when%20away%3A%20%0D%0AWatch%20missing%20after%20sleep%3A%20%0D%0AWhat%20would%20stop%20me%20from%20using%20Nearvale%3A%20">by email</a> or <a href="https://github.com/MaelWeb/nearvale-releases/issues">in public on GitHub</a>. A sentence is enough. Did pairing work? Did it lock too early or too late? Keep email addresses, device names, logs and license keys private.</p>
+  <a class="btn btn--secondary" href="#pricing">Compare annual and lifetime plans</a>
 </section>
 
 <section class="section section--alt" id="privacy">

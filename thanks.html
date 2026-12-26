@@ -6,11 +6,11 @@
 <!-- 纯静态站：只允许加载本站资源，禁止内联脚本；感谢页的脚本放在 assets/thanks.js -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Thank you · Nearvale</title>
-<meta name="description" content="Thanks for buying Nearvale. Here is how to activate your license.">
+<title>Order and activation · Nearvale</title>
+<meta name="description" content="Check your Nearvale order, find your license key and activate the app.">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="assets/icon.png">
-<link rel="stylesheet" href="assets/style.css?v=d2fd399f">
+<link rel="stylesheet" href="assets/style.css?v=c213d80c">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,15 +22,24 @@
 </header>
 <main id="main">
 <article class="prose">
-<div id="payment-failed" hidden>
-<h1>Your payment didn't complete</h1>
-<p>No license key was issued for this attempt. You can <a href="index.html#pricing">try again</a>. If you were charged anyway, email <a href="mailto:support@nearvale.app">support@nearvale.app</a> and we will sort it out.</p>
+<div id="payment-unknown">
+<h1>Check your order and activate Nearvale</h1>
+<p>Check your confirmation email or the customer portal for your order status before paying again.</p>
 </div>
-<p id="payment-pending" class="updated" hidden>We are still confirming your payment. Your license key will arrive by email as soon as it completes, usually within a few minutes.</p>
-<div id="thanks-success">
+<div id="payment-failed" hidden>
+<h1>Checkout didn’t complete</h1>
+<p>Check your orders first. If you were charged, contact support. If there’s no charge or active order, you can <a href="index.html#pricing">choose a plan again</a>.</p>
+</div>
+<div id="payment-pending" hidden>
+<h1>Payment confirmation pending</h1>
+<p>Check for any remaining verification steps at checkout or look for an email later. Please don’t pay again.</p>
+</div>
+<div id="thanks-success" hidden>
 <h1>Thank you for buying Nearvale</h1>
-<p>Your license key is on its way to your email inbox.</p>
-
+<p>Check your purchase email for your license key.</p>
+</div>
+<p>Missing your key? Use your purchase email to check orders and keys in the <a href="https://customer.dodopayments.com/login/bus_0NsGztARVTKrTQzP86LXi">customer portal</a> or contact <a href="mailto:support@nearvale.app">support@nearvale.app</a>. Never send your full license key or card details.</p>
+<div id="activation">
 <div id="license" hidden>
   <p><strong>Your license key</strong></p>
   <div class="key-box"><code id="license-key"></code><button type="button" id="license-copy" data-copied="Copied">Copy</button></div>
@@ -45,10 +54,9 @@
 </ol>
 <p>Moving to another Mac later? Click <strong>Deactivate This Mac</strong> first. You can use up to 3 Macs at the same time.</p>
 <p>Subscribed to the annual plan? Your renewal date, cancellation and payment method are in the <a href="https://customer.dodopayments.com/login/bus_0NsGztARVTKrTQzP86LXi">customer portal</a>, also reachable from “Manage Subscription…” in Settings → License.</p>
-<p>Questions? Email <a href="mailto:support@nearvale.app">support@nearvale.app</a>.</p>
 </div>
 </article>
-<script src="assets/thanks.js?v=8aff14ff"></script>
+<script src="assets/thanks.js?v=a880249a"></script>
 
 </main>
 <footer class="site-footer">

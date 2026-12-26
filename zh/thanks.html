@@ -6,11 +6,11 @@
 <!-- 纯静态站：只允许加载本站资源，禁止内联脚本；感谢页的脚本放在 assets/thanks.js -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>感谢购买 · Nearvale</title>
-<meta name="description" content="感谢购买 Nearvale，下面是激活许可证的方法。">
+<title>订单与激活 · Nearvale</title>
+<meta name="description" content="查看 Nearvale 订单、找回许可证密钥及激活应用。">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="../assets/icon.png">
-<link rel="stylesheet" href="../assets/style.css?v=d2fd399f">
+<link rel="stylesheet" href="../assets/style.css?v=c213d80c">
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -22,15 +22,24 @@
 </header>
 <main id="main">
 <article class="prose">
-<div id="payment-failed" hidden>
-<h1>付款没有完成</h1>
-<p>这次尝试没有发放许可证密钥。你可以<a href="index.html#pricing">重新购买</a>。如果仍然被扣了款，请发邮件到 <a href="mailto:support@nearvale.app">support@nearvale.app</a>，我们会处理。</p>
+<div id="payment-unknown">
+<h1>查看订单与激活方式</h1>
+<p>请以购买邮箱中的确认信或客户门户里的订单为准。尚未确认时请勿重复付款。</p>
 </div>
-<p id="payment-pending" class="updated" hidden>我们正在确认你的付款，完成后许可证密钥会立即发到你的邮箱，通常只需几分钟。</p>
-<div id="thanks-success">
+<div id="payment-failed" hidden>
+<h1>结账没有完成</h1>
+<p>请先查看订单。如果已经扣款，请联系支持。如果没有扣款或有效订单，可以<a href="index.html#pricing">重新选择方案</a>。</p>
+</div>
+<div id="payment-pending" hidden>
+<h1>付款尚未确认</h1>
+<p>请查看结账页是否还有验证步骤，或稍后检查购买邮箱。请勿重复付款。</p>
+</div>
+<div id="thanks-success" hidden>
 <h1>感谢购买 Nearvale</h1>
-<p>许可证密钥已经发往你的邮箱。</p>
-
+<p>请在购买邮箱里查收许可证密钥。</p>
+</div>
+<p>找不到密钥？用购买邮箱登录<a href="https://customer.dodopayments.com/login/bus_0NsGztARVTKrTQzP86LXi">客户门户</a>查看订单和密钥，或发邮件到 <a href="mailto:support@nearvale.app">support@nearvale.app</a>。请勿发送完整密钥或银行卡信息。</p>
+<div id="activation">
 <div id="license" hidden>
   <p><strong>你的许可证密钥</strong></p>
   <div class="key-box"><code id="license-key"></code><button type="button" id="license-copy" data-copied="已复制">复制</button></div>
@@ -45,10 +54,9 @@
 </ol>
 <p>以后要换电脑，先点<strong>停用这台 Mac</strong>。最多可同时在 3 台 Mac 上使用。</p>
 <p>订阅了年度方案？续费日期、取消与换卡都在<a href="https://customer.dodopayments.com/login/bus_0NsGztARVTKrTQzP86LXi">客户门户</a>里，应用的「设置 → 授权」也有「管理订阅…」入口。</p>
-<p>有问题请发邮件到 <a href="mailto:support@nearvale.app">support@nearvale.app</a>。</p>
 </div>
 </article>
-<script src="../assets/thanks.js?v=8aff14ff"></script>
+<script src="../assets/thanks.js?v=a880249a"></script>
 
 </main>
 <footer class="site-footer">

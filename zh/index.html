@@ -27,7 +27,7 @@
 <meta name="twitter:description" content="Nearvale 在你的 Apple Watch 离开时自动锁定 Mac，回来时自动唤醒。适用于 macOS 14 及以上的菜单栏小工具。">
 <meta name="twitter:image" content="https://nearvale.app/assets/og.png">
 <link rel="icon" type="image/png" href="../assets/icon.png">
-<link rel="stylesheet" href="../assets/style.css?v=d2fd399f">
+<link rel="stylesheet" href="../assets/style.css?v=c213d80c">
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -43,10 +43,10 @@
   <h1>戴上手表走开，Mac 自动锁屏。</h1>
   <p class="hero__lead">Nearvale 用 Apple Watch 与 Mac 之间的蓝牙距离，替你完成「离开工位就锁屏」这件总被忘记的事；回来时自动点亮屏幕，交给系统的「使用 Apple Watch 解锁」。</p>
   <div class="actions">
-    <a class="btn btn--primary" href="https://github.com/MaelWeb/nearvale-releases/releases/latest/download/Nearvale.dmg">下载免费试用</a>
+    <a class="btn btn--primary" href="https://github.com/MaelWeb/nearvale-releases/releases/latest/download/Nearvale.dmg">免费下载试用 14 天</a>
     <a class="btn btn--secondary" href="#pricing">每年 $5.99 起</a>
   </div>
-  <p class="hero__meta">macOS 14 及以上 · 本机判断远近 · 默认无需提供登录密码 · <a href="https://github.com/MaelWeb/nearvale-releases/releases/latest">所有版本与校验和</a></p>
+  <p class="hero__meta">无需绑卡 · <a href="#try">下载后，试一次离开锁屏</a><br>macOS 14 及以上 · 本机判断远近 · 默认无需提供登录密码 · <a href="https://github.com/MaelWeb/nearvale-releases/releases/latest">所有版本与校验和</a></p>
   <img class="hero__shot" src="../assets/menubar-zh.png" alt="Nearvale 菜单栏面板的四种状态" width="1760" height="454">
 </section>
 
@@ -72,13 +72,20 @@
   </div>
 </section>
 
-<section class="section">
-  <h2>一分钟上手</h2>
+<section class="section trial" id="try">
+  <h2>先在自己的工位试一次</h2>
+  <p class="section__lead">用装有 macOS 14 或更新版本的 Mac 和 Apple Watch，确认两台设备登录同一个 Apple 账户。手表上不用装 App。<a href="https://github.com/MaelWeb/nearvale-releases/releases/latest/download/Nearvale.dmg">下载 14 天免费试用版</a>，无需绑卡。</p>
   <ol class="steps">
-    <li><strong>安装并打开 Nearvale</strong>菜单栏出现图标，跟随引导授权蓝牙。</li>
-    <li><strong>绑定你的 Apple Watch</strong>在设置里选中手表即可，手表端无需安装任何东西。</li>
-    <li><strong>开启「使用 Apple Watch 解锁」</strong>在 macOS 系统设置里打开，回来时就能自动解锁而不只是亮屏。</li>
+    <li><strong>授权并绑定手表</strong>打开 Nearvale，按<a href="help.html#2-权限设置">权限清单</a>允许蓝牙和锁屏所需权限。在「设置 → 设备」绑定手表。</li>
+    <li><strong>坐好，校准 10 秒</strong>打开「设置 → 距离 → 距离校准向导」，保持平时的坐姿。再像往常一样打字、读文档，看看会不会误锁。</li>
+    <li><strong>戴表走开，再回来</strong>先收起敏感内容，保持 Mac 开盖、清醒。走远几秒，回来后在「设置 → 诊断」核对锁定记录。自动解锁需另开 macOS 的「使用 Apple Watch 解锁」。</li>
   </ol>
+  <h3>结果怎么样？</h3>
+  <details><summary>找不到手表，或 Mac 睡醒后认不出它</summary><p>确认手表已解锁，戴着它靠近 Mac。列表里只有未命名设备时，先看信号最强的一项，移远手腕确认读数下降。睡醒后一直搜不到，可以重新绑定。</p></details>
+  <details><summary>坐着也会锁屏</summary><p>解锁后在菜单栏点「刚才这次是误锁？」让 Nearvale 自动调整。如果换了工位，重新校准一次。</p></details>
+  <details><summary>走开了却没锁屏</summary><p>先手动按 ⌃⌘Q 锁屏。回来后确认菜单栏没有暂停或处于信任场所，再看「设置 → 权限」和「诊断」里的原因。蓝牙会受环境影响，重要场合请手动锁屏。</p></details>
+  <p class="trial-note">欢迎<a href="mailto:support@nearvale.app?subject=Nearvale%20%E8%AF%95%E7%94%A8%E5%8F%8D%E9%A6%88&amp;body=%E8%AF%B7%E5%A1%AB%E5%86%99%E8%AF%95%E8%BF%87%E7%9A%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E5%85%B6%E4%BB%96%E5%8F%AF%E7%95%99%E7%A9%BA%E3%80%82%0D%0AmacOS%20/%20Nearvale%20%E7%89%88%E6%9C%AC%EF%BC%9A%0D%0A%E6%88%90%E5%8A%9F%E7%BB%91%E5%AE%9A%E6%89%8B%E8%A1%A8%EF%BC%9A%0D%0A%E5%9D%90%E7%9D%80%E6%97%B6%E8%AF%AF%E9%94%81%EF%BC%9A%0D%0A%E8%B5%B0%E5%BC%80%E5%90%8E%E6%9C%AA%E9%94%81%EF%BC%9A%0D%0AMac%20%E7%9D%A1%E9%86%92%E5%90%8E%E6%89%BE%E4%B8%8D%E5%88%B0%E6%89%8B%E8%A1%A8%EF%BC%9A%0D%0A%E6%9C%80%E5%BD%B1%E5%93%8D%E6%88%91%E7%BB%A7%E7%BB%AD%E4%BD%BF%E7%94%A8%E7%9A%84%E6%98%AF%EF%BC%9A">写邮件反馈</a>，也可以在 <a href="https://github.com/MaelWeb/nearvale-releases/issues">GitHub 公开讨论</a>。一句话就够了，比如「绑上了，坐着没误锁，走开锁了，睡醒没试」。请勿公开邮箱、设备名、日志或密钥。</p>
+  <a class="btn btn--secondary" href="#pricing">比较年付和买断</a>
 </section>
 
 <section class="section section--alt" id="privacy">
@@ -109,7 +116,7 @@
         <li>以后所有版本的更新都包含在内</li>
         <li>购买后 14 天内无理由全额退款</li>
       </ul>
-      <a class="btn btn--primary" href="https://checkout.dodopayments.com/buy/pdt_0NsHEbGOZ3ZdhHYW1bqCz?quantity=1&amp;redirect_url=https%3A%2F%2Fnearvale.app%2Fthanks.html">买断 Nearvale</a>
+      <a class="btn btn--primary" href="https://checkout.dodopayments.com/buy/pdt_0NsHEbGOZ3ZdhHYW1bqCz?quantity=1&amp;redirect_url=https%3A%2F%2Fnearvale.app%2Fzh%2Fthanks.html">买断 Nearvale</a>
     </div>
     <div class="price-card">
       <span class="price-card__badge price-card__badge--quiet">结账后再试用 7 天</span>
@@ -122,7 +129,7 @@
         <li>在<a href="https://customer.dodopayments.com/login/bus_0NsGztARVTKrTQzP86LXi">客户门户</a>随时取消、换卡或查看续费日期</li>
         <li>首次扣款与每次续费后 14 天内可申请全额退款</li>
       </ul>
-      <a class="btn btn--secondary" href="https://checkout.dodopayments.com/buy/pdt_0NsdkvYOimzjL3AWDvNRY?quantity=1&amp;redirect_url=https%3A%2F%2Fnearvale.app%2Fthanks.html">订阅 Nearvale</a>
+      <a class="btn btn--secondary" href="https://checkout.dodopayments.com/buy/pdt_0NsdkvYOimzjL3AWDvNRY?quantity=1&amp;redirect_url=https%3A%2F%2Fnearvale.app%2Fzh%2Fthanks.html">订阅 Nearvale</a>
     </div>
   </div>
   <p class="price-card__fine pricing__fine">许可证密钥会发到你的邮箱。打开 Nearvale → 设置 → 授权，粘贴密钥并点「激活」。之后想从订阅改为买断，买断后在授权页「更换密钥」即可，并记得在客户门户取消订阅。购买即表示你同意<a href="terms.html">许可协议</a>与<a href="refund.html">退款政策</a>。</p>

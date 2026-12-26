@@ -13,15 +13,18 @@
     if (el) el.hidden = !visible;
   }
 
-  // 失败与过期：不显示「感谢购买」，以免让人以为已经买到了。
+  // 未知或缺少状态（包括刷新后）沿用静态说明，不能据此宣称已付款。
   var status = (params.get("status") || "").toLowerCase();
-  if (status === "failed" || status === "expired" || status === "cancelled") {
-    show("thanks-success", false);
-    show("payment-failed", true);
+  var failed = ["failed", "expired", "cancelled", "canceled"].includes(status);
+  var pending = ["processing", "pending", "on_hold"].includes(status) || status.startsWith("requires_");
+  var success = ["succeeded", "active"].includes(status);
+  show("payment-unknown", !failed && !pending && !success);
+  show("payment-failed", failed);
+  show("payment-pending", pending);
+  show("thanks-success", success);
+  if (failed || pending) {
+    show("activation", false);
     return;
-  }
-  if (status === "processing" || status.indexOf("requires_") === 0) {
-    show("payment-pending", true);
   }
 
   var keys = (params.get("license_key") || "")
